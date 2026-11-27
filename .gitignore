@@ -1,0 +1,18 @@
+# machine-specific copies of the configs (cluster paths)
+config/*_local.yaml
+__pycache__/
+*.pyc
+logs/
+results/
+jobs/
+weights/*
+!weights/README.md
+# data (also when symlinked)
+/datasets
+dataset/dataset_json/*.json
+*.pth
+*.pt
+*.out
+*.err
+.vscode/
+.idea/
